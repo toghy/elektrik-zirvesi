@@ -38,14 +38,19 @@ Requires a free [EPİAŞ Transparency Platform](https://seffaflik.epias.com.tr) 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env            # EPİAŞ username and password
-
-python 1_download_data.py       # consumption, load plan, temperature forecasts
-python 2_peak_analysis.py       # peak analysis and charts
-python 3_peak_alert.py          # backtest
-python 4_forecast_tomorrow.py   # the next day's 24 hours
-python -m pytest tests
+cp .env.example .env
 ```
+
+Add your EPİAŞ username and password to `.env`, then run the scripts in order:
+
+```bash
+python 1_download_data.py
+python 2_peak_analysis.py
+python 3_peak_alert.py
+python 4_forecast_tomorrow.py
+```
+
+Run the tests with `python -m pytest tests`.
 
 ## Structure
 
