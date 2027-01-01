@@ -1,0 +1,9 @@
+eptr2>=1.4
+pandas>=2.2
+numpy
+lightgbm>=4.3
+holidays>=0.60
+matplotlib>=3.8
+requests
+python-dotenv
+pytest

@@ -1,0 +1,29 @@
+{
+ "test": [
+  "2025-01-01 00:00:00",
+  "2026-10-31 23:00:00"
+ ],
+ "temperature": false,
+ "threshold_mw": {
+  "2025": 54420,
+  "2026": 55390
+ },
+ "result": {
+  "Same hour last week": {
+   "peak_days": 47,
+   "caught": 28,
+   "missed": 19,
+   "false_alerts": 19,
+   "hourly_mape": 5.36,
+   "daily_peak_mape": 5.13
+  },
+  "Model": {
+   "peak_days": 47,
+   "caught": 39,
+   "missed": 8,
+   "false_alerts": 11,
+   "hourly_mape": 2.24,
+   "daily_peak_mape": 2.11
+  }
+ }
+}

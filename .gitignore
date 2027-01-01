@@ -1,0 +1,7 @@
+.env
+.eptr2-tgt
+data/
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
